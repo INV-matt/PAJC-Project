@@ -1,7 +1,8 @@
-package it.unibs.ctf.client;
+package it.unibs.ctf.client.controller;
 
 import javax.swing.SwingUtilities;
 
+import it.unibs.ctf.client.model.ClientModel;
 import it.unibs.ctf.common.InputData;
 
 public class ClientController implements InputListener {

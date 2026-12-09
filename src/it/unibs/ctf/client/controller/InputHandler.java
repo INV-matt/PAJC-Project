@@ -1,4 +1,4 @@
-package it.unibs.ctf.client;
+package it.unibs.ctf.client.controller;
 
 import java.awt.Component;
 import java.awt.event.FocusAdapter;

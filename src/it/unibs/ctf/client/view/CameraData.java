@@ -1,4 +1,4 @@
-package it.unibs.ctf.client;
+package it.unibs.ctf.client.view;
 
 public class CameraData {
 	private double dirX = 1;

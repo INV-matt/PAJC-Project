@@ -1,4 +1,4 @@
-package it.unibs.ctf.client;
+package it.unibs.ctf.client.controller;
 
 import it.unibs.ctf.common.ServerMsg;
 

@@ -1,4 +1,4 @@
-package it.unibs.ctf.client;
+package it.unibs.ctf.client.controller;
 
 public interface InputListener {
 	public void inputChanged(

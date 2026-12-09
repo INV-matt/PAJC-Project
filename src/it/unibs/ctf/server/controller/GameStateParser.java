@@ -1,4 +1,4 @@
-package it.unibs.ctf.server;
+package it.unibs.ctf.server.controller;
 
 import java.util.List;
 import java.util.concurrent.CopyOnWriteArrayList;
@@ -9,6 +9,7 @@ import it.unibs.ctf.common.Globals;
 import it.unibs.ctf.common.PlayerState;
 import it.unibs.ctf.common.ServerMsg;
 import it.unibs.ctf.common.WorldData;
+import it.unibs.ctf.server.model.ServerGameModel;
 
 public class GameStateParser {
 	private final List<ClientNetworkHandler> clients = new  CopyOnWriteArrayList<>();

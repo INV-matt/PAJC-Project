@@ -1,4 +1,4 @@
-package it.unibs.ctf.server;
+package it.unibs.ctf.server.controller;
 
 import java.util.Deque;
 import java.util.concurrent.ConcurrentLinkedDeque;
@@ -8,6 +8,7 @@ import java.util.concurrent.TimeUnit;
 
 import it.unibs.ctf.common.Globals;
 import it.unibs.ctf.common.InputData;
+import it.unibs.ctf.server.model.ServerGameModel;
 
 public class ServerController {
 	private final ServerGameModel state;

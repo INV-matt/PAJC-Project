@@ -1,4 +1,4 @@
-package it.unibs.ctf.server;
+package it.unibs.ctf.server.model;
 
 public class WorldTile {
 	

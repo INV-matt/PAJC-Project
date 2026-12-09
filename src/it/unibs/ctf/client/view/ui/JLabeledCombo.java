@@ -1,4 +1,4 @@
-package it.unibs.ctf.client.ui;
+package it.unibs.ctf.client.view.ui;
 
 import java.awt.FlowLayout;
 import java.util.ArrayList;

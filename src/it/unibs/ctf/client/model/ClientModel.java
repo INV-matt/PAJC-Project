@@ -1,4 +1,4 @@
-package it.unibs.ctf.client;
+package it.unibs.ctf.client.model;
 
 import java.util.List;
 import java.util.concurrent.CopyOnWriteArrayList;

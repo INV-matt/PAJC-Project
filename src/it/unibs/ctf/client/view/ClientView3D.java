@@ -1,4 +1,4 @@
-package it.unibs.ctf.client;
+package it.unibs.ctf.client.view;
 
 import java.awt.BasicStroke;
 import java.awt.Color;
@@ -15,6 +15,9 @@ import java.util.List;
 import javax.swing.JLabel;
 import javax.swing.JPanel;
 
+import it.unibs.ctf.client.controller.ServerMsgReceiver;
+import it.unibs.ctf.client.model.ClientModel;
+import it.unibs.ctf.client.model.GameModelListener;
 import it.unibs.ctf.common.Globals;
 import it.unibs.ctf.common.PlayerState;
 import it.unibs.ctf.common.ServerMsg;
@@ -34,7 +37,7 @@ public class ClientView3D extends JPanel implements GameModelListener, ServerMsg
 	private transient volatile int pixels[];
 	private transient volatile double zbuffer[];
 	
-	private transient volatile String latestServerMsg = "CIAO";
+	private transient volatile String latestServerMsg = "";
 //	private JLabel lbl_serverMsg;
 
 	
@@ -170,7 +173,7 @@ public class ClientView3D extends JPanel implements GameModelListener, ServerMsg
 			zbuffer[x] = perpWallDst;
 			
 			// Draw Walls
-			int lineHeight = 4 * (int)(h / perpWallDst);
+			int lineHeight = (int)(h / perpWallDst);
 			int top = (h - lineHeight) / 2;
 			int start = Math.max(0, top);
 			int end = Math.min(h, top + lineHeight);

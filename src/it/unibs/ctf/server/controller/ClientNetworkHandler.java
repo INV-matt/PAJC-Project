@@ -1,4 +1,4 @@
-package it.unibs.ctf.server;
+package it.unibs.ctf.server.controller;
 
 import java.io.BufferedInputStream;
 import java.io.BufferedOutputStream;

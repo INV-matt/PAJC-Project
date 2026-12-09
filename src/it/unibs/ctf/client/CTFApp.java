@@ -7,6 +7,12 @@ import javax.swing.JFrame;
 import javax.swing.JOptionPane;
 import javax.swing.SwingUtilities;
 
+import it.unibs.ctf.client.controller.ClientController;
+import it.unibs.ctf.client.controller.ClientNetwork;
+import it.unibs.ctf.client.controller.InputHandler;
+import it.unibs.ctf.client.model.ClientModel;
+import it.unibs.ctf.client.view.ClientView2D;
+import it.unibs.ctf.client.view.ClientView3D;
 import it.unibs.ctf.common.Globals;
 
 
@@ -22,7 +28,7 @@ public class CTFApp {
 		int port = Globals.PORT;
 		
 		ClientModel model = new ClientModel();
-//		ClientView2D view2d = new ClientView2D(80, 72);
+		ClientView2D view2d = new ClientView2D(80, 72);
 		ClientView3D view = new ClientView3D(160, 144);
 		ClientNetwork netw = new ClientNetwork();
 		ClientController ctrl = new ClientController(netw, model, view);
@@ -30,7 +36,7 @@ public class CTFApp {
 
 		
 		model.addListener(view);
-//		model.addListener(view2d);
+		model.addListener(view2d);
 		netw.setDisconnectHandler(() -> SwingUtilities.invokeLater(() -> {
 			JOptionPane.showMessageDialog(null, "Disconnected");
 			System.exit(0);
@@ -55,14 +61,14 @@ public class CTFApp {
 			main.setBounds(0, 0, view.getPreferredSize().width, view.getPreferredSize().height);
 			main.setVisible(true);
 			
-//			JFrame sec = new JFrame("2d");
-//			sec.setLocationByPlatform(true);
-//			sec.setLocationRelativeTo(null);
-//			sec.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-//			sec.getContentPane().add(view2d);
-//			sec.pack();
-//			sec.setBounds(400, 0, view2d.getPreferredSize().width, view2d.getPreferredSize().height);
-//			sec.setVisible(true);
+			JFrame sec = new JFrame("2d");
+			sec.setLocationByPlatform(true);
+			sec.setLocationRelativeTo(null);
+			sec.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+			sec.getContentPane().add(view2d);
+			sec.pack();
+			sec.setBounds(400, 0, view2d.getPreferredSize().width, view2d.getPreferredSize().height);
+			sec.setVisible(true);
 
 			
 		});

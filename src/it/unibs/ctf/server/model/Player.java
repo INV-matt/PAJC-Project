@@ -1,4 +1,4 @@
-package it.unibs.ctf.server;
+package it.unibs.ctf.server.model;
 
 import it.unibs.ctf.common.InputData;
 import it.unibs.ctf.engine.Vec2;

@@ -9,6 +9,10 @@ import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
 import it.unibs.ctf.common.Globals;
+import it.unibs.ctf.server.controller.ClientNetworkHandler;
+import it.unibs.ctf.server.controller.GameStateParser;
+import it.unibs.ctf.server.controller.ServerController;
+import it.unibs.ctf.server.model.ServerGameModel;
 
 public class CTFServerApp {
 	private final int port;

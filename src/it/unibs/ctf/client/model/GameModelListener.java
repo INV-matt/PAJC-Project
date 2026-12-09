@@ -1,4 +1,4 @@
-package it.unibs.ctf.client;
+package it.unibs.ctf.client.model;
 
 public interface GameModelListener {
 	public void modelChanged(ClientModel model);

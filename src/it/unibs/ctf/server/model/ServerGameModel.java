@@ -1,4 +1,4 @@
-package it.unibs.ctf.server;
+package it.unibs.ctf.server.model;
 
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -12,7 +12,7 @@ import it.unibs.ctf.engine.Vec2i;
 public class ServerGameModel {
 	private final Map<Integer, Player> players = new LinkedHashMap<>();
 	
-	private final WorldTile[][] map = new WorldTile[Globals.WIDTH_TILES][Globals.HEIGHT_TILES];
+	private WorldTile[][] map = new WorldTile[Globals.WIDTH_TILES][Globals.HEIGHT_TILES];
 	
 	public ServerGameModel() {
 		initializeMap();
@@ -27,9 +27,7 @@ public class ServerGameModel {
 	}
 
 	public void addPlayer(int id) {
-		float startX = 20 * id + Globals.TILE_SIZE;
-		float startY = 20 * id + Globals.TILE_SIZE;
-		players.put(id, new Player(id, startX, startY));
+		players.put(id, new Player(id, 1.5f * Globals.TILE_SIZE, 1.5f * Globals.TILE_SIZE));
 	}
 
 	public void removePlayer(int id) {
@@ -59,12 +57,13 @@ public class ServerGameModel {
 	}
 	
 	private void initializeMap() {
-		for (int c = 0; c < map.length; ++c){
-			for (int r = 0; r < map[0].length; ++r){
-				if (c == 0 || c == map.length - 1 || r == 0 || r == map[0].length - 1) map[c][r] = new WorldTile(1, 1, 1);
-				else map[c][r] = new WorldTile(0, 0, 0);
-			}
-		}
+//		for (int c = 0; c < map.length; ++c){
+//			for (int r = 0; r < map[0].length; ++r){
+//				if (c == 0 || c == map.length - 1 || r == 0 || r == map[0].length - 1) map[c][r] = new WorldTile(1, 1, 1);
+//				else map[c][r] = new WorldTile(0, 0, 0);
+//			}
+//		}
+		map = MapGenerator.randomMaze(Globals.WIDTH_TILES, Globals.WIDTH_TILES, 50, 500);
 	}
 
 }

@@ -1,4 +1,4 @@
-package it.unibs.ctf.client;
+package it.unibs.ctf.client.view;
 
 import java.awt.BasicStroke;
 import java.awt.Color;
@@ -12,6 +12,7 @@ import java.util.List;
 
 import javax.swing.JPanel;
 
+import it.unibs.ctf.client.model.GameModelListener;
 import it.unibs.ctf.common.Globals;
 import it.unibs.ctf.common.PlayerState;
 
